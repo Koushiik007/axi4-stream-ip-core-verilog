@@ -1,0 +1,15 @@
+# Simulation Output Artifacts
+*.vcd
+*.vvp
+sim/axi_sim
+sim/*.out
+*.lxt
+*.lxt2
+*.fst
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.vscode/
